@@ -3,11 +3,8 @@ Program:UltimateRobot.h
 Course:Object Oriented Programming and Data Structures
 Trimester: 2410
 Name:Venggadanaathan A/L K.Salvam
-ID: 1231303562
 Lecture Section: TC4L
 Tutorial Section: T14L
-Email: 1231303562@student.mmu.edu.my
-Phone: 013-2777732
 ********/
 
 #ifndef ULTIMATEROBOT_H
